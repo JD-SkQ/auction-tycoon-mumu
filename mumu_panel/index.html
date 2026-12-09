@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拍卖大亨 · 控制台</title>
+  <link rel="stylesheet" href="/panel.css">
+  <script src="/panel.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand"><span class="mark" aria-hidden="true">拍</span><span>拍卖大亨</span></div>
+      <span id="connection" class="status" data-tone="idle" role="status">连接中</span>
+    </div>
+  </header>
+  <main class="workspace">
+    <header class="page-heading">
+      <div><h1>自动对局控制台</h1><p>新贵场 · 大众场</p></div>
+      <div class="run-actions">
+        <button type="button" id="start-run" class="primary" disabled>开始</button>
+        <button type="button" id="stop-run" class="secondary stop" disabled>停止</button>
+      </div>
+    </header>
+
+    <section class="snapshot" aria-label="最新对局" aria-live="polite">
+      <div class="metric"><span>当前状态</span><strong id="live-phase">—</strong><small id="live-detail">等待读取对局</small></div>
+      <div class="metric"><span>最近大厅余额</span><strong id="wallet" class="numeric">—</strong><small>竞拍硬币</small></div>
+      <div class="metric"><span>上局净收益</span><strong id="profit" class="numeric">—</strong><small id="last-room">已核实结算</small></div>
+    </section>
+
+    <p id="feedback" class="notice" role="status" hidden></p>
+
+    <div class="panels setup">
+      <section class="card" aria-labelledby="device-title">
+        <div class="card-header">
+          <h2 id="device-title">MuMu 连接</h2><span id="device-status" class="status" data-tone="idle">未检测</span>
+        </div>
+        <form id="device-form" class="device-form">
+          <label>安装目录<input id="device-root" placeholder="留空自动查找" spellcheck="false" disabled></label>
+          <div class="device-fields">
+            <label>实例编号<input id="device-index" type="number" min="0" max="999" step="1" list="device-list" required disabled></label>
+            <label>ADB 地址<input id="device-adb" placeholder="留空读取所选实例的地址" spellcheck="false" disabled></label>
+          </div>
+          <datalist id="device-list"></datalist>
+          <p id="device-instances" class="muted" hidden></p>
+          <div class="actions">
+            <button type="button" id="device-find" class="secondary" disabled>查找实例</button>
+            <button type="button" id="device-check" class="secondary" disabled>检测连接</button>
+            <button type="submit" id="device-save" class="primary" disabled>保存设置</button>
+          </div>
+        </form>
+        <p id="device-detail" class="muted" role="status">打开所选实例后即可检测截图。</p>
+        <img id="device-frame" class="device-frame" alt="MuMu 连接检测截图" width="768" height="432" hidden>
+      </section>
+
+      <section class="card" aria-labelledby="model-title">
+        <h2 id="model-title">当前模型</h2>
+        <div id="model-observed" class="model-observed"><p class="muted">等待查询实盘模型</p></div>
+        <ul id="models" class="model-list"><li class="muted">正在读取发布配置</li></ul>
+      </section>
+    </div>
+
+    <div class="panels">
+      <section class="card" aria-labelledby="schedule-title">
+        <div class="card-header">
+          <h2 id="schedule-title">每日定时</h2>
+          <button type="button" id="schedule" class="switch" role="switch" aria-checked="false" aria-labelledby="schedule-title" disabled><span></span></button>
+        </div>
+        <form id="schedule-form">
+          <div class="times">
+            <label>开始时间<input id="start-time" type="time" required disabled></label>
+            <label>停止时间<input id="stop-time" type="time" required disabled></label>
+          </div>
+          <div class="schedule-actions"><span id="schedule-detail">定时未启用</span><button type="submit" id="save" class="primary" disabled>保存定时</button></div>
+        </form>
+      </section>
+      <section class="card activity" aria-labelledby="history-title">
+        <h2 id="history-title">最近活动</h2>
+        <ul id="history"><li><span>等待脚本日志</span></li></ul>
+      </section>
+    </div>
+    <details id="logs" class="card activity logs">
+      <summary>日志与诊断</summary>
+      <div class="actions">
+        <button type="button" id="logs-folder" class="secondary">打开日志目录</button>
+        <button type="button" id="logs-refresh" class="secondary">刷新日志</button>
+        <button type="button" id="logs-copy" class="secondary" disabled>复制诊断</button>
+      </div>
+      <p id="logs-path" class="muted"></p>
+      <pre id="logs-content" tabindex="0">展开后读取最近日志</pre>
+    </details>
+    <footer>关闭网页后，定时会在本机面板服务运行期间继续生效。</footer>
+  </main>
+</body>
+</html>

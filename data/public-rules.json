@@ -1,0 +1,19 @@
+{
+  "room": "大众场",
+  "entry_fee": 3750,
+  "room_recommended_bankroll": 300000,
+  "final_opening": 80000,
+  "bid_step": 20000,
+  "large_raise": 100000,
+  "bid_attempts": 5,
+  "purchase_limit_seen": 3,
+  "rush_fees": {
+    "2": 30000,
+    "3": 20000,
+    "4": 10000
+  },
+  "simulation_assumptions": {
+    "unsold_penalty": 100000,
+    "loser_rebate_fraction": 0.25
+  }
+}

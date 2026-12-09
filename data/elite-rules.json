@@ -1,0 +1,18 @@
+{
+  "room": "新贵场",
+  "entry_fee": 50000,
+  "room_recommended_bankroll": 4000000,
+  "final_opening": 250000,
+  "bid_step": 250000,
+  "large_raise": 1000000,
+  "purchase_limit_seen": 2,
+  "rush_fees": {
+    "2": 150000,
+    "3": 100000,
+    "4": 50000
+  },
+  "simulation_assumptions": {
+    "unsold_penalty": 100000,
+    "loser_rebate_fraction": 0.25
+  }
+}

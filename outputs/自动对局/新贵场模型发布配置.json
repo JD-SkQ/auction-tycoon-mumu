@@ -1,0 +1,20 @@
+{
+  "release": "models/新贵场.json",
+  "maximize_profit": true,
+  "entry_fee": 50000,
+  "restrict_final_bid": true,
+  "avoid_paid_outlines_for": [
+    "佩洛伊斯",
+    "艾莲"
+  ],
+  "purchase_order": "vote",
+  "guard_first_bid": true,
+  "prepare_while_leading": true,
+  "leading_prefill_steps": 2,
+  "reference_upper_retention": 0.5,
+  "forecast_width": 1.5,
+  "purchase_ranker": {
+    "path": "models/新贵场-选卡.json",
+    "model": "共享线性·低门槛1.5万"
+  }
+}

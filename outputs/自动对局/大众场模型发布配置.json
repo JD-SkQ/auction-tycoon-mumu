@@ -1,0 +1,6 @@
+{
+  "release": "models/大众场.json",
+  "maximize_profit": true,
+  "entry_fee": 0,
+  "restrict_final_bid": false
+}

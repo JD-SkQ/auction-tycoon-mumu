@@ -1,0 +1,2491 @@
+{
+  "rows": 355,
+  "price_sum": 129544200,
+  "items": [
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 4000000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 4000000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 4000000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 4000000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 4,
+      "height": 3,
+      "price": 1800000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 3,
+      "height": 4,
+      "price": 1800000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 3,
+      "price": 1800000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 1750000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 4,
+      "price": 1600000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 1550000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 1550000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1550000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 4,
+      "height": 3,
+      "price": 1500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 1500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 1500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 1500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 1500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1500000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1500000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "Z",
+      "width": 1,
+      "height": 1,
+      "price": 1500000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 1500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 3,
+      "height": 4,
+      "price": 1400000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 1400000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 3,
+      "price": 1400000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 1300000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 1300000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 1300000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1300000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 3,
+      "price": 1300000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 1300000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 1250000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 1250000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 1200000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 1200000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1200000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 4,
+      "price": 1200000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 3,
+      "price": 1200000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 1150000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 1150000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 1150000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1150000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "Z",
+      "width": 1,
+      "height": 1,
+      "price": 1150000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 1100000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1100000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1100000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "Z",
+      "width": 1,
+      "height": 1,
+      "price": 1100000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 1100000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 1090000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 1050000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 1050000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 2,
+      "height": 2,
+      "price": 1050000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 1050000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 4,
+      "height": 3,
+      "price": 1050000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 3,
+      "price": 1000000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 4,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 3,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 2,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 3,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 980000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 980000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 3,
+      "height": 2,
+      "price": 950000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 3,
+      "price": 900000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 850000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "Z",
+      "width": 1,
+      "height": 1,
+      "price": 850000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 850000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 750000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 720000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 680000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 2,
+      "price": 620000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 600000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 580000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 3,
+      "height": 3,
+      "price": 550000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 550000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 520000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 500000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 500000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 4,
+      "height": 3,
+      "price": 480000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 480000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 470000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 460000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 460000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 450000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 450000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 3,
+      "height": 3,
+      "price": 420000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 420000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 410000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 400000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 400000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 400000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 386000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 380000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 360000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 340000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 340000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 340000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 340000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 320000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 300000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 3,
+      "price": 300000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 300000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 300000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 300000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 280000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 280000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 274000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 260000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 240000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 240000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 230000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 220000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 220000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 2,
+      "height": 1,
+      "price": 200000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "Z",
+      "width": 1,
+      "height": 2,
+      "price": 200000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 200000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 200000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 195000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 195000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 190000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 185000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 185000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 182000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 180000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 180000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 180000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 180000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 180000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 180000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 180000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 175000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 175000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 3,
+      "price": 172000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 3,
+      "height": 2,
+      "price": 170000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 170000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 165000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 165000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 160000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 160000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 160000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 160000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 158000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 3,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 3,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 156000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 3,
+      "height": 2,
+      "price": 155000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 155000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 150000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 145000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 145000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 145000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 3,
+      "height": 2,
+      "price": 140000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 140000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 3,
+      "height": 2,
+      "price": 138000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 135000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 135000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 135000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 135000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 130000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 125000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 125000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 3,
+      "height": 3,
+      "price": 120000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 120000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 120000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 120000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 120000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 115000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 110000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 110000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 110000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 110000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 105000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 105000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 105000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 100000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 98000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 95000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 95000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 95000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "S",
+      "width": 2,
+      "height": 3,
+      "price": 94000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 90000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 85000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 85000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 85000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 3,
+      "height": 2,
+      "price": 85000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 82000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 80000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 80000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 80000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 75000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 2,
+      "height": 2,
+      "price": 70000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 70000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 70000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 70000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 65000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 60000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 60000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 59000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 55000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 3,
+      "price": 55000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 3,
+      "height": 2,
+      "price": 55000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 55000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 55000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 52000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "S",
+      "width": 2,
+      "height": 3,
+      "price": 50000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 50000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 50000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 2,
+      "height": 1,
+      "price": 50000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 50000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 50000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 2,
+      "price": 50000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 3,
+      "height": 3,
+      "price": 48000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "S",
+      "width": 1,
+      "height": 1,
+      "price": 45000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 45000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 44500
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 44500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 40000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 39000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 39000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 39000
+    },
+    {
+      "category": "收藏纪念",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 36000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 36000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 34000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 3,
+      "height": 2,
+      "price": 33500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 33500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 33500
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 33000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 33000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 33000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 32000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 32000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 32000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 32000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 32000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 32000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 32000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 3,
+      "height": 3,
+      "price": 29000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 29000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 29000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 29000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 28000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 28000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 28000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 27500
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 27500
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 27500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 27000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 3,
+      "height": 3,
+      "price": 25000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 25000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 25000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 25000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 3,
+      "height": 3,
+      "price": 24000
+    },
+    {
+      "category": "音像文件",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 22500
+    },
+    {
+      "category": "音像文件",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 22500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 22000
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 3,
+      "height": 2,
+      "price": 20500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 20500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 20500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 2,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 2,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 1,
+      "height": 1,
+      "price": 20000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "A",
+      "width": 2,
+      "height": 1,
+      "price": 18000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 3,
+      "height": 2,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 17750
+    },
+    {
+      "category": "战术装备",
+      "rarity": "C",
+      "width": 1,
+      "height": 2,
+      "price": 16800
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 12000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 12000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 9000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 8000
+    },
+    {
+      "category": "战术装备",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 7500
+    },
+    {
+      "category": "战术装备",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 7500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 5000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 3,
+      "price": 3500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 3500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 3,
+      "price": 3000
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 3000
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 2650
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 2650
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 2650
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 2500
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 2500
+    },
+    {
+      "category": "战术装备",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 2500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 3,
+      "height": 2,
+      "price": 2500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 3,
+      "height": 3,
+      "price": 2250
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 2250
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 2250
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 2200
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 2200
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 2200
+    },
+    {
+      "category": "音像文件",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 2050
+    },
+    {
+      "category": "音像文件",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 2050
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 1950
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 1950
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 1950
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 1800
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 1750
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 1750
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 1750
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 1650
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 1650
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 1650
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 3,
+      "price": 1550
+    },
+    {
+      "category": "音像文件",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 1550
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 2,
+      "price": 1550
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 1550
+    },
+    {
+      "category": "音像文件",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 1550
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 1,
+      "height": 2,
+      "price": 1550
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 1550
+    },
+    {
+      "category": "工业物资",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 1550
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 3,
+      "height": 3,
+      "price": 1350
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 2,
+      "height": 1,
+      "price": 1350
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "B",
+      "width": 1,
+      "height": 1,
+      "price": 1350
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 1150
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 2,
+      "height": 2,
+      "price": 700
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 700
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 700
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 2,
+      "height": 2,
+      "price": 600
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 1,
+      "height": 2,
+      "price": 600
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 600
+    },
+    {
+      "category": "音像文件",
+      "rarity": "C",
+      "width": 3,
+      "height": 2,
+      "price": 500
+    },
+    {
+      "category": "音像文件",
+      "rarity": "C",
+      "width": 3,
+      "height": 2,
+      "price": 500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 3,
+      "height": 2,
+      "price": 500
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 500
+    },
+    {
+      "category": "战术装备",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 1,
+      "height": 2,
+      "price": 500
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 1,
+      "height": 2,
+      "price": 500
+    },
+    {
+      "category": "战术装备",
+      "rarity": "C",
+      "width": 1,
+      "height": 2,
+      "price": 500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 500
+    },
+    {
+      "category": "珠宝饰品",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 500
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 500
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 3,
+      "height": 3,
+      "price": 400
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 400
+    },
+    {
+      "category": "工业物资",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 400
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 1,
+      "height": 2,
+      "price": 400
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 400
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 3,
+      "height": 3,
+      "price": 300
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 2,
+      "height": 1,
+      "price": 300
+    },
+    {
+      "category": "日用服饰",
+      "rarity": "C",
+      "width": 1,
+      "height": 1,
+      "price": 300
+    }
+  ]
+}
